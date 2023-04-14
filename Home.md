@@ -1,1 +1,1 @@
-Welcome to the CXX-Chess wiki!
+Welcome to the Kingfish wiki!
